@@ -13,7 +13,7 @@ body {
 
 
 header {
- background: rgb(251, 253, 253);
+ background-color: rgb(251, 253, 253);
  padding: 20px 8px;
  display: flex;
  justify-content: space-between;
@@ -37,4 +37,36 @@ nav a {
 
 nav a:hover {
     color: #16a99b;
+}
+
+
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+    background-color:rgb(114, 247, 202) ;
+}
+
+.subtitle {
+    letter-spacing: 4px;
+    color:rgb(25, 97, 73);
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin: 25px 0;
+    color:rgb(70, 139, 116);
+}
+
+.hero p {
+    margin-bottom: 25px;
+    font-size: 18px;
+}
+
+.button {
+    display: inline-block;
+    background-color:cadetblue;
+    color: white;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 30px;
 }
