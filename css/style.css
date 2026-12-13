@@ -70,3 +70,40 @@ nav a:hover {
     padding: 15px 30px;
     border-radius: 30px;
 }
+
+
+section {
+    padding: 75px 9%;
+}
+
+section h2 {
+    text-align: center;
+    color: #168e83;
+    font-size: 34px;
+    margin-bottom: 35px;
+}
+
+
+.description {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+    line-height: 1.9;
+    font-size: 18px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+
+.card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px #cde4df;
+}
