@@ -6,7 +6,35 @@
 
 
 body {
-    background-color:cornsilk ;
-    font-family: Arial, Helvetica, sans-serif;
-    color:rgb(38, 131, 131) ;
+ background-color:rgb(250, 248, 240) ;
+ font-family: Arial, Helvetica, sans-serif;
+ color:rgb(6, 10, 10) ;
+}
+
+
+header {
+ background: rgb(251, 253, 253);
+ padding: 20px 8px;
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ flex-wrap: wrap;
+}
+
+.logo {
+font-size: 30px;
+font-weight: bold;
+color: #159c91;
+letter-spacing: 2px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #315b57;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #16a99b;
 }
